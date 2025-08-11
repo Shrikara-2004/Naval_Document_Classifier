@@ -1,0 +1,1522 @@
+[
+  {
+    "source":"PIB_Official",
+    "category":"Intelligence_Report",
+    "title":"PIB Naval Update",
+    "content":"Indian Navy conducts maritime security operations in Arabian Sea. Enhanced surveillance maintained along western coastline.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":"https:\/\/pib.gov.in",
+    "synthetic":null,
+    "priority":null
+  },
+  {
+    "source":"Defense_News",
+    "category":"Operational_Order",
+    "title":"Naval Exercise Update",
+    "content":"Indian Navy ships participate in joint maritime exercise. Multiple vessels demonstrate operational capabilities.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":null,
+    "synthetic":null,
+    "priority":null
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 1",
+    "content":"URGENT: Suspicious vessel activity detected in Andaman Sea near Echo-3. INS Kolkata dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 2",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Charlie-2. INS Chennai dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 3",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Echo-3. INS Delhi dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 4",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Alpha-7. INS Rajput dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 5",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Echo-3. INS Shivalik dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 6",
+    "content":"URGENT: Suspicious vessel activity detected in Lakshadweep Sea near Delta-6. INS Rajput dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 7",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Bravo-4. INS Shivalik dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.189440",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 8",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Echo-3. INS Vikrant dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 9",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Alpha-7. INS Vikrant dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 10",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Echo-3. INS Kolkata dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 11",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Alpha-7. INS Chennai dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 12",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Charlie-2. INS Rajput dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 13",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Charlie-2. INS Shivalik dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 14",
+    "content":"URGENT: Suspicious vessel activity detected in Indian Ocean near Echo-3. INS Chennai dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 15",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Bravo-4. INS Chennai dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 16",
+    "content":"URGENT: Suspicious vessel activity detected in Andaman Sea near Alpha-7. INS Delhi dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 17",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Bravo-4. INS Chennai dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 18",
+    "content":"URGENT: Suspicious vessel activity detected in Lakshadweep Sea near Delta-6. INS Rajput dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 19",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Delta-6. INS Delhi dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 20",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Bravo-4. INS Vikrant dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 21",
+    "content":"URGENT: Suspicious vessel activity detected in Arabian Sea near Alpha-7. INS Delhi dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 22",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Alpha-7. INS Vikrant dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 23",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Delta-6. INS Rajput dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 24",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Echo-3. INS Shivalik dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 25",
+    "content":"URGENT: Suspicious vessel activity detected in Andaman Sea near Bravo-4. INS Vikrant dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 26",
+    "content":"URGENT: Suspicious vessel activity detected in Andaman Sea near Charlie-2. INS Vikrant dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 27",
+    "content":"URGENT: Suspicious vessel activity detected in Lakshadweep Sea near Bravo-4. INS Vikrant dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 28",
+    "content":"URGENT: Suspicious vessel activity detected in Indian Ocean near Charlie-2. INS Vikrant dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 29",
+    "content":"URGENT: Suspicious vessel activity detected in Bay of Bengal near Echo-3. INS Rajput dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Intelligence_Report",
+    "title":"Intelligence Report - Document 30",
+    "content":"URGENT: Suspicious vessel activity detected in Indian Ocean near Bravo-4. INS Kolkata dispatched for investigation. Immediate response protocol activated.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 1",
+    "content":"Operation Sea Guard: INS Rajput to conduct patrol operations in Indian Ocean. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 2",
+    "content":"Operation Sea Guard: INS Vikrant to conduct patrol operations in Indian Ocean. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 3",
+    "content":"Operation Sea Guard: INS Chennai to conduct patrol operations in Andaman Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 4",
+    "content":"Operation Sea Guard: INS Rajput to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 5",
+    "content":"Operation Sea Guard: INS Shivalik to conduct patrol operations in Bay of Bengal. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 6",
+    "content":"Operation Sea Guard: INS Shivalik to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 7",
+    "content":"Operation Sea Guard: INS Delhi to conduct patrol operations in Arabian Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 8",
+    "content":"Operation Sea Guard: INS Rajput to conduct patrol operations in Arabian Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 9",
+    "content":"Operation Sea Guard: INS Delhi to conduct patrol operations in Andaman Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 10",
+    "content":"Operation Sea Guard: INS Delhi to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 11",
+    "content":"Operation Sea Guard: INS Rajput to conduct patrol operations in Andaman Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 12",
+    "content":"Operation Sea Guard: INS Rajput to conduct patrol operations in Indian Ocean. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 13",
+    "content":"Operation Sea Guard: INS Delhi to conduct patrol operations in Indian Ocean. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 14",
+    "content":"Operation Sea Guard: INS Kolkata to conduct patrol operations in Arabian Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 15",
+    "content":"Operation Sea Guard: INS Chennai to conduct patrol operations in Arabian Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 16",
+    "content":"Operation Sea Guard: INS Delhi to conduct patrol operations in Andaman Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 17",
+    "content":"Operation Sea Guard: INS Vikrant to conduct patrol operations in Indian Ocean. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 18",
+    "content":"Operation Sea Guard: INS Vikrant to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 19",
+    "content":"Operation Sea Guard: INS Shivalik to conduct patrol operations in Andaman Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 20",
+    "content":"Operation Sea Guard: INS Shivalik to conduct patrol operations in Indian Ocean. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 21",
+    "content":"Operation Sea Guard: INS Shivalik to conduct patrol operations in Arabian Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 22",
+    "content":"Operation Sea Guard: INS Rajput to conduct patrol operations in Arabian Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 23",
+    "content":"Operation Sea Guard: INS Chennai to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 24",
+    "content":"Operation Sea Guard: INS Delhi to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 25",
+    "content":"Operation Sea Guard: INS Chennai to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 26",
+    "content":"Operation Sea Guard: INS Delhi to conduct patrol operations in Arabian Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 27",
+    "content":"Operation Sea Guard: INS Delhi to conduct patrol operations in Bay of Bengal. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 28",
+    "content":"Operation Sea Guard: INS Vikrant to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 29",
+    "content":"Operation Sea Guard: INS Kolkata to conduct patrol operations in Lakshadweep Sea. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Operational_Order",
+    "title":"Operational Order - Document 30",
+    "content":"Operation Sea Guard: INS Shivalik to conduct patrol operations in Bay of Bengal. Mission duration 72 hours. Weather conditions favorable for operations.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 1",
+    "content":"CRITICAL: Radar system malfunction reported on INS Chennai during patrol in Lakshadweep Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 2",
+    "content":"CRITICAL: Radar system malfunction reported on INS Rajput during patrol in Indian Ocean. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 3",
+    "content":"CRITICAL: Radar system malfunction reported on INS Kolkata during patrol in Lakshadweep Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 4",
+    "content":"CRITICAL: Radar system malfunction reported on INS Rajput during patrol in Arabian Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 5",
+    "content":"CRITICAL: Radar system malfunction reported on INS Vikrant during patrol in Lakshadweep Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 6",
+    "content":"CRITICAL: Radar system malfunction reported on INS Vikrant during patrol in Andaman Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 7",
+    "content":"CRITICAL: Radar system malfunction reported on INS Chennai during patrol in Indian Ocean. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 8",
+    "content":"CRITICAL: Radar system malfunction reported on INS Shivalik during patrol in Lakshadweep Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 9",
+    "content":"CRITICAL: Radar system malfunction reported on INS Chennai during patrol in Indian Ocean. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 10",
+    "content":"CRITICAL: Radar system malfunction reported on INS Kolkata during patrol in Indian Ocean. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 11",
+    "content":"CRITICAL: Radar system malfunction reported on INS Vikrant during patrol in Bay of Bengal. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 12",
+    "content":"CRITICAL: Radar system malfunction reported on INS Kolkata during patrol in Indian Ocean. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 13",
+    "content":"CRITICAL: Radar system malfunction reported on INS Rajput during patrol in Indian Ocean. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 14",
+    "content":"CRITICAL: Radar system malfunction reported on INS Kolkata during patrol in Bay of Bengal. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 15",
+    "content":"CRITICAL: Radar system malfunction reported on INS Shivalik during patrol in Andaman Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 16",
+    "content":"CRITICAL: Radar system malfunction reported on INS Rajput during patrol in Arabian Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 17",
+    "content":"CRITICAL: Radar system malfunction reported on INS Kolkata during patrol in Andaman Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 18",
+    "content":"CRITICAL: Radar system malfunction reported on INS Kolkata during patrol in Bay of Bengal. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 19",
+    "content":"CRITICAL: Radar system malfunction reported on INS Delhi during patrol in Arabian Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 20",
+    "content":"CRITICAL: Radar system malfunction reported on INS Rajput during patrol in Lakshadweep Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 21",
+    "content":"CRITICAL: Radar system malfunction reported on INS Chennai during patrol in Bay of Bengal. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 22",
+    "content":"CRITICAL: Radar system malfunction reported on INS Rajput during patrol in Andaman Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 23",
+    "content":"CRITICAL: Radar system malfunction reported on INS Delhi during patrol in Andaman Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 24",
+    "content":"CRITICAL: Radar system malfunction reported on INS Rajput during patrol in Lakshadweep Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 25",
+    "content":"CRITICAL: Radar system malfunction reported on INS Chennai during patrol in Andaman Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 26",
+    "content":"CRITICAL: Radar system malfunction reported on INS Delhi during patrol in Bay of Bengal. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 27",
+    "content":"CRITICAL: Radar system malfunction reported on INS Kolkata during patrol in Andaman Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 28",
+    "content":"CRITICAL: Radar system malfunction reported on INS Delhi during patrol in Arabian Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 29",
+    "content":"CRITICAL: Radar system malfunction reported on INS Delhi during patrol in Arabian Sea. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Equipment_Status",
+    "title":"Equipment Status - Document 30",
+    "content":"CRITICAL: Radar system malfunction reported on INS Delhi during patrol in Bay of Bengal. Technical team deployed. Ship operating on backup systems.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 1",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Rajput. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 2",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Shivalik. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 3",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Delhi. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 4",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Vikrant. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 5",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Chennai. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 6",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Shivalik. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 7",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Delhi. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 8",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Delhi. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 9",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Vikrant. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 10",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Vikrant. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 11",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Kolkata. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 12",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Rajput. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 13",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Vikrant. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 14",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Chennai. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 15",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Kolkata. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 16",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Delhi. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 17",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Delhi. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 18",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Rajput. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 19",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Chennai. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 20",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Rajput. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 21",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Rajput. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 22",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Kolkata. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 23",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Vikrant. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 24",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Delhi. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 25",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Shivalik. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 26",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Chennai. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 27",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Rajput. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 28",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Shivalik. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 29",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Rajput. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Personnel_Communication",
+    "title":"Personnel Communication - Document 30",
+    "content":"Administrative notice: Navigation training exercise scheduled for all personnel aboard INS Rajput. Report to designated stations by 0800 hours tomorrow.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 1",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Rajput advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 2",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Kolkata advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.190456",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 3",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Rajput advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 4",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Delhi advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 5",
+    "content":"Weather alert: Rough sea conditions forecast in Andaman Sea. All naval vessels including INS Delhi advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 6",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Rajput advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 7",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Kolkata advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 8",
+    "content":"Weather alert: Rough sea conditions forecast in Andaman Sea. All naval vessels including INS Vikrant advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 9",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Kolkata advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 10",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Delhi advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 11",
+    "content":"Weather alert: Rough sea conditions forecast in Andaman Sea. All naval vessels including INS Rajput advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 12",
+    "content":"Weather alert: Rough sea conditions forecast in Bay of Bengal. All naval vessels including INS Vikrant advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 13",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Kolkata advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 14",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Kolkata advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 15",
+    "content":"Weather alert: Rough sea conditions forecast in Lakshadweep Sea. All naval vessels including INS Delhi advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 16",
+    "content":"Weather alert: Rough sea conditions forecast in Lakshadweep Sea. All naval vessels including INS Kolkata advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 17",
+    "content":"Weather alert: Rough sea conditions forecast in Andaman Sea. All naval vessels including INS Vikrant advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 18",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Delhi advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 19",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Shivalik advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 20",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Kolkata advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 21",
+    "content":"Weather alert: Rough sea conditions forecast in Lakshadweep Sea. All naval vessels including INS Delhi advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 22",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Shivalik advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 23",
+    "content":"Weather alert: Rough sea conditions forecast in Bay of Bengal. All naval vessels including INS Shivalik advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 24",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Shivalik advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 25",
+    "content":"Weather alert: Rough sea conditions forecast in Lakshadweep Sea. All naval vessels including INS Rajput advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"CRITICAL"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 26",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Shivalik advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 27",
+    "content":"Weather alert: Rough sea conditions forecast in Arabian Sea. All naval vessels including INS Chennai advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 28",
+    "content":"Weather alert: Rough sea conditions forecast in Andaman Sea. All naval vessels including INS Rajput advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"HIGH"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 29",
+    "content":"Weather alert: Rough sea conditions forecast in Indian Ocean. All naval vessels including INS Chennai advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"LOW"
+  },
+  {
+    "source":"Synthetic_Naval",
+    "category":"Weather_Navigation",
+    "title":"Weather Navigation - Document 30",
+    "content":"Weather alert: Rough sea conditions forecast in Bay of Bengal. All naval vessels including INS Chennai advised to exercise extreme caution.",
+    "timestamp":"2025-08-10T19:37:46.191453",
+    "url":null,
+    "synthetic":true,
+    "priority":"MEDIUM"
+  }
+]

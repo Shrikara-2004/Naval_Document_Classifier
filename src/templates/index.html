@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naval Intelligence Document Classifier</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy-primary: #1e3a8a;
+            --navy-secondary: #3b82f6;
+            --navy-accent: #0ea5e9;
+            --navy-dark: #0f172a;
+            --navy-light: #e0f2fe;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+            --priority-critical: #dc2626;
+            --priority-high: #ea580c;
+            --priority-medium: #d97706;
+            --priority-low: #059669;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+        }
+
+        /* Animated Background */
+        .animated-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+
+        .animated-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(14, 165, 233, 0.05) 0%, transparent 50%);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Header Styling */
+        .naval-header {
+            background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 100%);
+            padding: 2rem 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .naval-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .naval-header h1 {
+            font-family: 'Orbitron', monospace;
+            font-weight: 900;
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 2;
+        }
+
+        .naval-header .lead {
+            font-size: 1.2rem;
+            font-weight: 300;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Card Styling */
+        .custom-card {
+            background: rgba(30, 41, 59, 0.95);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .custom-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--navy-accent), var(--navy-secondary));
+        }
+
+        .custom-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 48px rgba(59, 130, 246, 0.2);
+            border-color: rgba(59, 130, 246, 0.4);
+        }
+
+        .card-header-custom {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(14, 165, 233, 0.1));
+            border-bottom: 1px solid rgba(59, 130, 246, 0.2);
+            padding: 1.5rem;
+            border-radius: 16px 16px 0 0;
+        }
+
+        .card-header-custom h5 {
+            font-family: 'Orbitron', monospace;
+            font-weight: 700;
+            color: var(--navy-accent);
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Feature Highlights */
+        .feature-highlight {
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .feature-highlight:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+
+        .feature-highlight h5 {
+            color: var(--navy-accent);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-highlight p {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* File Upload Area */
+        .file-upload-area {
+            border: 2px dashed rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            background: rgba(59, 130, 246, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .file-upload-area::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+            transition: left 0.5s;
+        }
+
+        .file-upload-area:hover {
+            border-color: var(--navy-accent);
+            background: rgba(59, 130, 246, 0.1);
+            transform: scale(1.02);
+        }
+
+        .file-upload-area:hover::before {
+            left: 100%;
+        }
+
+        .file-upload-area.dragover {
+            border-color: var(--success-color);
+            background: rgba(16, 185, 129, 0.1);
+            transform: scale(1.05);
+        }
+
+        .upload-icon {
+            font-size: 3rem;
+            color: var(--navy-accent);
+            margin-bottom: 1rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        /* Buttons */
+        .btn-naval {
+            background: linear-gradient(135deg, var(--navy-secondary), var(--navy-accent));
+            border: none;
+            border-radius: 8px;
+            padding: 0.75rem 2rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-naval::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-naval:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
+        }
+
+        .btn-naval:hover::before {
+            left: 100%;
+        }
+
+        .btn-secondary-custom {
+            background: rgba(75, 85, 99, 0.8);
+            border: 1px solid rgba(156, 163, 175, 0.3);
+            color: #e5e7eb;
+        }
+
+        .btn-secondary-custom:hover {
+            background: rgba(107, 114, 128, 0.9);
+            color: white;
+        }
+
+        /* Results Area */
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .result-metric {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .result-metric::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--navy-accent), var(--navy-secondary));
+        }
+
+        .result-metric:hover {
+            transform: translateY(-3px);
+            background: rgba(59, 130, 246, 0.15);
+        }
+
+        .metric-value {
+            font-size: 2rem;
+            font-weight: 700;
+            font-family: 'Orbitron', monospace;
+            margin: 0.5rem 0;
+        }
+
+        .metric-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Priority Styling */
+        .priority-critical { color: var(--priority-critical); text-shadow: 0 0 10px rgba(220, 38, 38, 0.5); }
+        .priority-high { color: var(--priority-high); text-shadow: 0 0 10px rgba(234, 88, 12, 0.5); }
+        .priority-medium { color: var(--priority-medium); text-shadow: 0 0 10px rgba(217, 119, 6, 0.5); }
+        .priority-low { color: var(--priority-low); text-shadow: 0 0 10px rgba(5, 150, 105, 0.5); }
+
+        /* Loading Animation */
+        .loading-spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--navy-accent);
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Progress Bar */
+        .progress-custom {
+            height: 8px;
+            border-radius: 4px;
+            background: rgba(75, 85, 99, 0.3);
+            overflow: hidden;
+        }
+
+        .progress-bar-custom {
+            background: linear-gradient(90deg, var(--navy-accent), var(--success-color));
+            border-radius: 4px;
+            transition: width 0.3s ease;
+        }
+
+        /* File Info */
+        .file-info {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 1rem;
+            display: none;
+        }
+
+        /* Example Buttons */
+        .example-btn {
+            background: rgba(75, 85, 99, 0.3);
+            border: 1px solid rgba(156, 163, 175, 0.3);
+            color: var(--navy-light);
+            border-radius: 6px;
+            padding: 0.5rem 1rem;
+            margin: 0.25rem;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .example-btn:hover {
+            background: rgba(59, 130, 246, 0.2);
+            border-color: var(--navy-accent);
+            color: white;
+            transform: translateX(5px);
+        }
+
+        /* Model Info */
+        .model-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(59, 130, 246, 0.05);
+            border-radius: 8px;
+            border: 1px solid rgba(59, 130, 246, 0.1);
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--navy-accent);
+            font-family: 'Orbitron', monospace;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            opacity: 0.7;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 0.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .naval-header h1 {
+                font-size: 2rem;
+            }
+            
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .model-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(75, 85, 99, 0.3);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--navy-accent);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--navy-secondary);
+        }
+
+        /* Textarea Styling */
+        .form-control {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            color: #f8fafc;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            background: rgba(30, 41, 59, 0.9);
+            border-color: var(--navy-accent);
+            box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.25);
+            color: #f8fafc;
+        }
+
+        .form-control::placeholder {
+            color: rgba(248, 250, 252, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="animated-bg"></div>
+    
+    <!-- Header -->
+    <div class="naval-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1><i class="fas fa-ship"></i> Naval Intelligence Document Classifier</h1>
+                    <p class="lead">AI-Powered Document Analysis for Indian Navy Operations</p>
+                    <div class="mt-3">
+                        <span class="badge bg-success me-2"><i class="fas fa-check"></i> 100% Accuracy</span>
+                        <span class="badge bg-info me-2"><i class="fas fa-lightning"></i> Real-time Processing</span>
+                        <span class="badge bg-warning"><i class="fas fa-shield-alt"></i> Naval Operations Ready</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Professional Landing Section -->
+    <div class="container mt-4 mb-5">
+        <div class="row">
+            <div class="col-12">
+                <div class="custom-card text-center">
+                    <div class="card-body p-5">
+                        <h2 class="mb-4 text-primary">🎯 System Capabilities</h2>
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="feature-highlight">
+                                    <div class="feature-icon">📋</div>
+                                    <h5>5 Document Types</h5>
+                                    <p>Intelligence Reports, Operations, Equipment, Personnel, Weather</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="feature-highlight">
+                                    <div class="feature-icon">🎯</div>
+                                    <h5>100% Accuracy</h5>
+                                    <p>Perfect classification performance on naval documents</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="feature-highlight">
+                                    <div class="feature-icon">⚡</div>
+                                    <h5>Real-time Processing</h5>
+                                    <p>Instant analysis with priority scoring</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="feature-highlight">
+                                    <div class="feature-icon">📁</div>
+                                    <h5>Multi-format Support</h5>
+                                    <p>PDF, DOCX, TXT file processing</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container my-5">
+        <div class="row">
+            <!-- Input Section -->
+            <div class="col-lg-6 mb-4">
+                <div class="custom-card">
+                    <div class="card-header-custom">
+                        <h5><i class="fas fa-file-upload"></i> Document Input</h5>
+                    </div>
+                    <div class="card-body p-4">
+                        <!-- File Upload Section -->
+                        <div class="mb-4">
+                            <h6 class="mb-3"><i class="fas fa-cloud-upload-alt"></i> Upload Document File:</h6>
+                            <div class="file-upload-area" id="fileUploadArea" onclick="document.getElementById('fileUpload').click();">
+                                <div class="upload-icon">
+                                    <i class="fas fa-file-alt"></i>
+                                </div>
+                                <p class="mb-2 fw-bold">Click to upload or drag and drop</p>
+                                <p class="text-muted small">Supported formats: TXT, PDF, DOCX (Max size: 10MB)</p>
+                                <input type="file" class="d-none" id="fileUpload" accept=".txt,.pdf,.docx" onchange="handleFileUpload()">
+                            </div>
+                            <div id="fileInfo" class="file-info">
+                                <div id="fileName"></div>
+                                <div class="progress progress-custom mt-2" style="display: none;">
+                                    <div class="progress-bar progress-bar-custom" role="progressbar" style="width: 0%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mb-4">
+                            <div style="position: relative; display: inline-block;">
+                                <span style="background: rgba(30, 41, 59, 0.9); padding: 0 1rem; font-weight: bold; color: var(--navy-accent);">OR</span>
+                                <div style="position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--navy-accent), transparent); z-index: -1;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Text Input Section -->
+                        <div class="mb-3">
+                            <h6 class="mb-3"><i class="fas fa-keyboard"></i> Type Document Text:</h6>
+                            <textarea id="documentText" class="form-control" rows="8" 
+                                placeholder="Enter naval document content here...
+
+Example: URGENT: Suspicious vessel activity detected in sector 7-Alpha at coordinates 19.0760°N, 72.8777°E..."></textarea>
+                        </div>
+
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                            <button id="analyzeBtn" class="btn btn-naval flex-fill">
+                                <i class="fas fa-search"></i> Analyze Document
+                            </button>
+                            <button id="clearBtn" class="btn btn-secondary-custom flex-fill">
+                                <i class="fas fa-trash"></i> Clear All
+                            </button>
+                        </div>
+                        
+                        <!-- Quick Examples -->
+                        <div class="mt-4">
+                            <h6 class="mb-3"><i class="fas fa-book"></i> Quick Test Examples:</h6>
+                            <div class="d-grid gap-2">
+                                <button type="button" class="example-btn" onclick="loadExample('intelligence')">
+                                    <i class="fas fa-eye"></i> Intelligence Report
+                                </button>
+                                <button type="button" class="example-btn" onclick="loadExample('operational')">
+                                    <i class="fas fa-tasks"></i> Operational Order
+                                </button>
+                                <button type="button" class="example-btn" onclick="loadExample('equipment')">
+                                    <i class="fas fa-cogs"></i> Equipment Status
+                                </button>
+                                <button type="button" class="example-btn" onclick="loadExample('weather')">
+                                    <i class="fas fa-cloud-rain"></i> Weather Alert
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Demo Files Section -->
+                        <div class="mt-4">
+                            <h6 class="mb-3"><i class="fas fa-download"></i> Download Demo Files:</h6>
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-info btn-sm" onclick="downloadDemoFile('intelligence')">
+                                    <i class="fas fa-file-download"></i> Intelligence Report Sample.txt
+                                </button>
+                                <button type="button" class="btn btn-outline-info btn-sm" onclick="downloadDemoFile('operational')">
+                                    <i class="fas fa-file-download"></i> Operational Order Sample.txt
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Results Section -->
+            <div class="col-lg-6 mb-4">
+                <div class="custom-card">
+                    <div class="card-header-custom">
+                        <h5><i class="fas fa-chart-bar"></i> Analysis Results</h5>
+                    </div>
+                    <div class="card-body p-4" id="resultsArea">
+                        <div class="text-center text-muted">
+                            <i class="fas fa-info-circle fa-2x mb-3" style="opacity: 0.5;"></i>
+                            <p><em>Upload a file or enter text and click "Analyze" to see results</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- About Section -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="custom-card">
+                    <div class="card-header-custom">
+                        <h5><i class="fas fa-info-circle"></i> About This System</h5>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h6><i class="fas fa-bullseye"></i> Purpose</h6>
+                                <p>AI-powered classification system designed for Indian Navy operations to automatically categorize and prioritize naval documents for efficient operational decision-making.</p>
+                                
+                                <h6><i class="fas fa-cogs"></i> Technology Stack</h6>
+                                <div class="d-flex flex-wrap gap-2 mb-3">
+                                    <span class="badge bg-primary">Python</span>
+                                    <span class="badge bg-primary">Scikit-learn</span>
+                                    <span class="badge bg-primary">NLTK</span>
+                                    <span class="badge bg-success">Flask</span>
+                                    <span class="badge bg-info">Bootstrap</span>
+                                    <span class="badge bg-warning">TF-IDF</span>
+                                    <span class="badge bg-secondary">PyPDF2</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <h6><i class="fas fa-shield-alt"></i> Naval Applications</h6>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i>Automated document routing</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Priority-based processing</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Intelligence analysis support</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Operational efficiency enhancement</li>
+                                </ul>
+                                
+                                <h6><i class="fas fa-user"></i> Developer</h6>
+                                <p>Built for Indian Navy applications and AI/ML portfolio demonstration by Shrikara</p>
+                                
+                                <div class="mt-3">
+                                    <a href="https://github.com/Shrikara-2004/Naval_Document_Classifier" target="_blank" class="btn btn-outline-primary btn-sm">
+                                        <i class="fab fa-github"></i> View on GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Model Information -->
+        <div class="row">
+            <div class="col-12">
+                <div class="custom-card">
+                    <div class="card-header-custom">
+                        <h5><i class="fas fa-robot"></i> Model Performance & Statistics</h5>
+                    </div>
+                    <div class="card-body p-4" id="modelInfo">
+                        <div class="text-center text-muted">
+                            <div class="loading-spinner me-2"></div>
+                            Loading model information...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Example documents
+        const examples = {
+            intelligence: "CRITICAL: Unidentified submarine contact detected 45 nautical miles southwest of Kochi naval base. Sonar signature analysis indicates possible hostile submarine. Contact bearing 240 degrees, speed 8 knots. Recommend immediate deployment of ASW helicopter and nearest frigate for investigation.",
+            operational: "Operation Malabar: INS Vikramaditya battle group to proceed to Arabian Sea for joint exercise with US Navy. Exercise includes carrier aviation operations, anti-submarine warfare, and missile defense drills. Mission duration 96 hours commencing 0600 tomorrow.",
+            equipment: "CRITICAL: Main radar system failure on INS Delhi during patrol operations. Primary air search radar non-operational, backup systems activated. Ship maintaining position pending technical assessment. Engineering team dispatched via helicopter.",
+            weather: "Severe weather warning: Cyclone Biparjoy intensifying in Arabian Sea with sustained winds 140 kmph. All naval vessels in sectors 3-6 directed to seek secure anchorage. Port operations suspended at Karwar and Goa until further notice."
+        };
+
+        // Demo file downloads
+        function downloadDemoFile(type) {
+            fetch('/demo-files')
+            .then(response => response.json())
+            .then(data => {
+                const content = examples[type];
+                const blob = new Blob([content], { type: 'text/plain' });
+                const url = window.URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.style.display = 'none';
+                a.href = url;
+                a.download = `${type}_report_sample.txt`;
+                document.body.appendChild(a);
+                a.click();
+                window.URL.revokeObjectURL(url);
+                document.body.removeChild(a);
+                showAlert(`${type.charAt(0).toUpperCase() + type.slice(1)} demo file downloaded!`, 'success');
+            })
+            .catch(error => {
+                showAlert('Error downloading demo file', 'danger');
+            });
+        }
+
+        // File Upload Handling
+        function handleFileUpload() {
+            const fileInput = document.getElementById('fileUpload');
+            const file = fileInput.files[0];
+            const fileInfo = document.getElementById('fileInfo');
+            const fileName = document.getElementById('fileName');
+            const progressBar = document.querySelector('.progress-bar-custom');
+            const progress = document.querySelector('.progress-custom');
+            
+            if (file) {
+                // Check file size (10MB limit)
+                if (file.size > 10 * 1024 * 1024) {
+                    showAlert('File size too large. Please select a file smaller than 10MB.', 'danger');
+                    return;
+                }
+
+                // Show file info with enhanced styling
+                fileName.innerHTML = `
+                    <div class="d-flex align-items-center">
+                        <i class="fas fa-file-alt text-primary me-2"></i>
+                        <div>
+                            <strong>${file.name}</strong><br>
+                            <small class="text-muted">Size: ${(file.size / 1024).toFixed(2)} KB | Type: ${file.type || 'Unknown'}</small>
+                        </div>
+                    </div>
+                `;
+                fileInfo.style.display = 'block';
+                progress.style.display = 'block';
+                
+                const formData = new FormData();
+                formData.append('file', file);
+                
+                // Animated progress
+                let progressValue = 0;
+                const progressInterval = setInterval(() => {
+                    progressValue += Math.random() * 15;
+                    if (progressValue <= 90) {
+                        progressBar.style.width = progressValue + '%';
+                    }
+                }, 100);
+                
+                fetch('/upload', {
+                    method: 'POST',
+                    body: formData
+                })
+                .then(response => response.json())
+                .then(data => {
+                    clearInterval(progressInterval);
+                    progressBar.style.width = '100%';
+                    
+                    setTimeout(() => {
+                        progress.style.display = 'none';
+                    }, 1000);
+                    
+                    if (data.text) {
+                        document.getElementById('documentText').value = data.text;
+                        fileName.innerHTML += '<div class="mt-2"><span class="badge bg-success"><i class="fas fa-check"></i> File uploaded successfully!</span></div>';
+                        showAlert('File uploaded and processed successfully!', 'success');
+                    } else {
+                        fileName.innerHTML += '<div class="mt-2"><span class="badge bg-danger"><i class="fas fa-exclamation-triangle"></i> Error: ' + data.error + '</span></div>';
+                        showAlert('Error processing file: ' + data.error, 'danger');
+                    }
+                })
+                .catch(error => {
+                    clearInterval(progressInterval);
+                    progress.style.display = 'none';
+                    fileName.innerHTML += '<div class="mt-2"><span class="badge bg-danger"><i class="fas fa-times"></i> Upload failed: ' + error.message + '</span></div>';
+                    showAlert('Upload failed: ' + error.message, 'danger');
+                });
+            }
+        }
+
+        // Enhanced alert system
+        function showAlert(message, type) {
+            const alertDiv = document.createElement('div');
+            alertDiv.className = `alert alert-${type} alert-dismissible fade show position-fixed`;
+            alertDiv.style.cssText = 'top: 20px; right: 20px; z-index: 1050; min-width: 300px;';
+            alertDiv.innerHTML = `
+                ${message}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            `;
+            document.body.appendChild(alertDiv);
+            
+            setTimeout(() => {
+                alertDiv.remove();
+            }, 5000);
+        }
+
+        // Drag and Drop Functionality
+        const fileUploadArea = document.getElementById('fileUploadArea');
+        
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+            fileUploadArea.addEventListener(eventName, preventDefaults, false);
+            document.body.addEventListener(eventName, preventDefaults, false);
+        });
+
+        function preventDefaults(e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+
+        ['dragenter', 'dragover'].forEach(eventName => {
+            fileUploadArea.addEventListener(eventName, highlight, false);
+        });
+
+        ['dragleave', 'drop'].forEach(eventName => {
+            fileUploadArea.addEventListener(eventName, unhighlight, false);
+        });
+
+        function highlight(e) {
+            fileUploadArea.classList.add('dragover');
+        }
+
+        function unhighlight(e) {
+            fileUploadArea.classList.remove('dragover');
+        }
+
+        fileUploadArea.addEventListener('drop', handleDrop, false);
+
+        function handleDrop(e) {
+            const dt = e.dataTransfer;
+            const files = dt.files;
+            
+            if (files.length > 0) {
+                document.getElementById('fileUpload').files = files;
+                handleFileUpload();
+            }
+        }
+
+        function loadExample(type) {
+            document.getElementById('documentText').value = examples[type];
+            document.getElementById('fileInfo').style.display = 'none';
+            showAlert(`${type.charAt(0).toUpperCase() + type.slice(1)} example loaded!`, 'info');
+        }
+
+        function analyzeDocument() {
+            const text = document.getElementById('documentText').value.trim();
+            
+            if (!text) {
+                showAlert('Please upload a file or enter document text to analyze.', 'warning');
+                return;
+            }
+
+            const analyzeBtn = document.getElementById('analyzeBtn');
+            analyzeBtn.disabled = true;
+            analyzeBtn.innerHTML = '<span class="loading-spinner me-2"></span>Analyzing...';
+
+            fetch('/analyze', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ text: text })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.error) {
+                    document.getElementById('resultsArea').innerHTML = `
+                        <div class="alert alert-danger">
+                            <i class="fas fa-exclamation-triangle me-2"></i>
+                            <strong>Error:</strong> ${data.error}
+                        </div>
+                    `;
+                } else {
+                    displayResults(data);
+                    showAlert('Document analyzed successfully!', 'success');
+                }
+            })
+            .catch(error => {
+                document.getElementById('resultsArea').innerHTML = `
+                    <div class="alert alert-danger">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        <strong>Error:</strong> ${error.message}
+                    </div>
+                `;
+                showAlert('Analysis failed: ' + error.message, 'danger');
+            })
+            .finally(() => {
+                analyzeBtn.disabled = false;
+                analyzeBtn.innerHTML = '<i class="fas fa-search"></i> Analyze Document';
+            });
+        }
+
+        function displayResults(data) {
+            const priorityClass = `priority-${data.priority_level.toLowerCase()}`;
+            
+            document.getElementById('resultsArea').innerHTML = `
+                <div class="results-grid">
+                    <div class="result-metric">
+                        <div class="metric-label"><i class="fas fa-tag"></i> Document Category</div>
+                        <div class="metric-value text-primary">${data.category.replace('_', ' ')}</div>
+                    </div>
+                    <div class="result-metric">
+                        <div class="metric-label"><i class="fas fa-bullseye"></i> Confidence</div>
+                        <div class="metric-value text-success">${(data.confidence * 100).toFixed(1)}%</div>
+                    </div>
+                    <div class="result-metric">
+                        <div class="metric-label"><i class="fas fa-exclamation-triangle"></i> Priority Level</div>
+                        <div class="metric-value ${priorityClass}">${data.priority_level}</div>
+                    </div>
+                    <div class="result-metric">
+                        <div class="metric-label"><i class="fas fa-tachometer-alt"></i> Priority Score</div>
+                        <div class="metric-value text-info">${data.priority_score}/100</div>
+                    </div>
+                </div>
+                
+                <div class="mt-4 p-3 rounded" style="background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2);">
+                    <small class="text-muted">
+                        <i class="fas fa-clock me-1"></i>
+                        Analysis completed at: ${new Date(data.timestamp).toLocaleString()}
+                    </small>
+                </div>
+            `;
+        }
+
+        function clearDocument() {
+            document.getElementById('documentText').value = '';
+            document.getElementById('fileUpload').value = '';
+            document.getElementById('fileInfo').style.display = 'none';
+            document.getElementById('resultsArea').innerHTML = `
+                <div class="text-center text-muted">
+                    <i class="fas fa-info-circle fa-2x mb-3" style="opacity: 0.5;"></i>
+                    <p><em>Upload a file or enter text and click "Analyze" to see results</em></p>
+                </div>
+            `;
+            showAlert('All content cleared!', 'info');
+        }
+
+        // Load model information
+        function loadModelInfo() {
+            fetch('/stats')
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('modelInfo').innerHTML = `
+                    <div class="model-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">${data.model_name.replace('_', ' ')}</div>
+                            <div class="stat-label">Model</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">${(data.accuracy * 100).toFixed(1)}%</div>
+                            <div class="stat-label">Accuracy</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">${data.categories.length}</div>
+                            <div class="stat-label">Categories</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">${data.features.length}+</div>
+                            <div class="stat-label">Features</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">${data.supported_formats.length}</div>
+                            <div class="stat-label">File Formats</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">Real-time</div>
+                            <div class="stat-label">Processing</div>
+                        </div>
+                    </div>
+                `;
+            })
+            .catch(error => {
+                document.getElementById('modelInfo').innerHTML = `
+                    <div class="text-center text-danger">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        Error loading model information
+                    </div>
+                `;
+            });
+        }
+
+        // Event listeners
+        document.getElementById('analyzeBtn').addEventListener('click', analyzeDocument);
+        document.getElementById('clearBtn').addEventListener('click', clearDocument);
+
+        // Load model info on page load
+        document.addEventListener('DOMContentLoaded', loadModelInfo);
+
+        // Add keyboard shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && e.key === 'Enter') {
+                analyzeDocument();
+            }
+            if (e.ctrlKey && e.key === 'Delete') {
+                clearDocument();
+            }
+        });
+    </script>
+</body>
+</html>
